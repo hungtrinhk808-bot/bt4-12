@@ -1,0 +1,20 @@
+﻿<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" Condition="false" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D3A2B9D1-0D5C-4A7A-9E8C-12A6F7B90101}</ProjectGuid>
+    <OutputType>WinExe</OutputType><RootNamespace>BilliardsClub</RootNamespace><AssemblyName>BilliardsClub</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion><FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' "><DebugSymbols>true</DebugSymbols><OutputPath>bin\Debug\</OutputPath><DefineConstants>DEBUG;TRACE</DefineConstants><WarningLevel>4</WarningLevel></PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' "><Optimize>true</Optimize><OutputPath>bin\Release\</OutputPath><DefineConstants>TRACE</DefineConstants><WarningLevel>4</WarningLevel></PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System"/><Reference Include="System.Core"/><Reference Include="System.Data"/><Reference Include="System.Drawing"/><Reference Include="System.Windows.Forms"/>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs"/><Compile Include="DTO\Models.cs"/><Compile Include="DAL\DBConnection.cs"/><Compile Include="DAL\BanBidaDAL.cs"/><Compile Include="DAL\HoaDonDAL.cs"/><Compile Include="DAL\ThongKeDAL.cs"/><Compile Include="BUS\BanBidaBUS.cs"/><Compile Include="BUS\HoaDonBUS.cs"/><Compile Include="GUI\MainForm.cs"/><Compile Include="GUI\OrderForm.cs"/><Compile Include="GUI\StatisticsForm.cs"/>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>
